@@ -1,0 +1,6 @@
+interface:
+  display_name: "SnapGene Operator"
+  short_description: "Safely automate SnapGene sequence workflows"
+  default_prompt: "Use $snapgene-operator to safely inspect, convert, annotate, digest, assemble, or export SnapGene-compatible sequence files."
+policy:
+  allow_implicit_invocation: true

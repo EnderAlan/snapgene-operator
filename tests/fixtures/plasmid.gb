@@ -1,0 +1,11 @@
+LOCUS       plasmid_test              46 bp    DNA     circular SYN 21-JUL-2026
+DEFINITION  Test circular plasmid.
+ACCESSION   TEST0001
+FEATURES             Location/Qualifiers
+     promoter        1..12
+                     /label="test_promoter"
+     CDS             complement(20..40)
+                     /label="test_cds"
+ORIGIN
+        1 atgcgtacgt tagctagcta ggatccggaa ttct aaccggtt atgc
+//
